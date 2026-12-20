@@ -1,0 +1,31 @@
+.f1{
+    width:24%;
+    border:2px solid black;
+    padding:10px;
+    background-color: rgb(144,50,60);
+}
+.f2{
+    width:24%;
+    border:2px solid black;
+    padding:10px;
+    background-color: rgb(14,50,60);
+}
+.f3{
+    width:24%;
+    border:2px solid black;
+    padding:10px;
+    background-color: rgb(144,150,60);
+}
+.f4{
+    width:24%;
+    border:2px solid black;
+    padding:10px;
+    background-color: rgb(144,50,160);
+}
+table{
+    width: 100;
+    border-collapse: collapse;
+}
+.container{
+    
+}
